@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "pic": "https://images.unsplash.com/photo-1564507592333-c60657eea523",
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.42 billion",
+    "interestingFact": "India is home to the Taj Mahal, one of the Seven Wonders of the World."
+  },
+  {
+    "id": 2,
+    "pic": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29",
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "332 million",
+    "interestingFact": "The United States has the largest economy in the world."
+  },
+  {
+    "id": 3,
+    "pic": "https://images.unsplash.com/photo-1549692520-acc6669e2f0c",
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "124 million",
+    "interestingFact": "Tokyo is the most populous metropolitan area in the world."
+  },
+  {
+    "id": 4,
+    "pic": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "216 million",
+    "interestingFact": "Brazil contains about 60% of the Amazon Rainforest."
+  },
+  {
+    "id": 5,
+    "pic": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9",
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFact": "Australia is the only country that is also a continent."
+  },
+  {
+    "id": 6,
+    "pic": "https://images.unsplash.com/photo-1501706362039-c6e80973b8d1",
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "38 million",
+    "interestingFact": "Canada has the longest coastline in the world."
+  },
+  {
+    "id": 7,
+    "pic": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": "84 million",
+    "interestingFact": "Germany has highways with no speed limit on some sections."
+  },
+  {
+    "id": 8,
+    "pic": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": "110 million",
+    "interestingFact": "Egypt is home to the Great Pyramids of Giza."
+  }
+]

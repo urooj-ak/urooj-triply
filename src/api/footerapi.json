@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "location",
+    "title": "Global Travel",
+    "details": "New Delhi, India"
+  },
+  {
+    "icon": "phone",
+    "title": "Call Us",
+    "details": "+91 98765 43210"
+  },
+  {
+    "icon": "email",
+    "title": "Email",
+    "details": "support@triply.com"
+  }
+]
